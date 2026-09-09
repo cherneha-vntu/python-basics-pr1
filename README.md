@@ -45,7 +45,7 @@ $ python3 task1.py
 Після обміну: a=20, b=10
 ```
 
-![Execution demonstration](screenshot1.png)
+![Task 1 execution demonstration](screenshot1.png)
 
 **Task 2 (`task2.py`)**
 ```text
@@ -54,7 +54,7 @@ $ python3 task2.py
 Модуль числа -50 дорівнює 50
 ```
 
-![Execution demonstration](screenshot2.png)
+![Task 2 execution demonstration](screenshot2.png)
 
 **Task 3 (`task3.py`)**
 ```text
@@ -63,7 +63,7 @@ $ python3 task3.py
 День 5 - це П'ятниця
 ```
 
-![Execution demonstration](screenshot3.png)
+![Task 3 execution demonstration](screenshot3.png)
 
 **Task 4 (`task4.py`)**
 ```text
@@ -72,7 +72,7 @@ $ python3 task4.py
 Сума цифр числа 1234 дорівнює 10
 ```
 
-![Execution demonstration](screenshot4.png)
+![Task 4 execution demonstration](screenshot4.png)
 
 **Task 5 (`task5.py`)**
 ```text
@@ -90,7 +90,7 @@ $ python3 task5.py
 Поточне: 10, Попереднє: 9, Сума: 19
 ```
 
-![Execution demonstration](screenshot5.png)
+![Task 5 execution demonstration](screenshot5.png)
 
 **Task 6 (`task6.py`)**
 ```text
@@ -100,7 +100,7 @@ $ python3 task6.py
 Результат: ' World'
 ```
 
-![Execution demonstration](screenshot6.png)
+![Task 6 execution demonstration](screenshot6.png)
 
 ## Contributing
 
